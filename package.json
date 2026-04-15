@@ -1,0 +1,23 @@
+{
+  "name": "ring-builder",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@babylonjs/core": "^7.x",
+    "@babylonjs/loaders": "^7.x",
+    "@jscad/modeling": "^2.x",
+    "@jscad/stl-serializer": "^2.x",
+    "react": "^18.x",
+    "react-dom": "^18.x"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.x",
+    "vite": "^5.x"
+  }
+}
